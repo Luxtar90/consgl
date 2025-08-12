@@ -26,12 +26,7 @@ Una aplicación interactiva del sistema solar desarrollada en Python con OpenGL 
    pip install -r requirements.txt
    ```
 
-3. **Genera las texturas** (opcional - se crean automáticamente):
-   ```bash
-   python create_textures.py
-   ```
-
-4. **Ejecuta la aplicación**:
+3. **Ejecuta la aplicación**:
    ```bash
    python constellation.py
    ```
